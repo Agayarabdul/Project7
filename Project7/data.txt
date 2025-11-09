@@ -1,0 +1,8 @@
+Budget: 998
+Ingredients:
+Tavuk 10kg 8azn/kg
+Yumurta 20kg 0.5azn/kg
+Un 50kg 1.2azn/kg
+Sut 30kg 1azn/kg
+Pendir 15kg 6azn/kg
+as 1kg 2azn/kg
